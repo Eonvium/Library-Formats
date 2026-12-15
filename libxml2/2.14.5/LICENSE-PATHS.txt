@@ -1,0 +1,3 @@
+./Copyright
+./result/html-tokenizer/NOTICE
+./test/html-tokenizer/NOTICE

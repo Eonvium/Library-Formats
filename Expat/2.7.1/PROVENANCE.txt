@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Formats
+Library=Expat
+Version=2.7.1
+Upstream=https://github.com/libexpat/libexpat.git
+ReleaseRef=R_2_7_1
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:15:31Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=f9a3eeb3e09fbea04b1c451ffc422ab2f1e45744

@@ -1,0 +1,3 @@
+./COPYING
+./expat/AUTHORS
+./expat/COPYING

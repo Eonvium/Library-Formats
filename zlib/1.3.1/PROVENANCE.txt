@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Formats
+Library=zlib
+Version=1.3.1
+Upstream=https://github.com/madler/zlib.git
+ReleaseRef=v1.3.1
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:15:28Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf

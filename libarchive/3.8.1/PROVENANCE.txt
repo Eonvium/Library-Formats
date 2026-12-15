@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Formats
+Library=libarchive
+Version=3.8.1
+Upstream=https://github.com/libarchive/libarchive.git
+ReleaseRef=v3.8.1
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:15:54Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=9525f90ca4bd14c7b335e2f8c84a4607b0af6bdf

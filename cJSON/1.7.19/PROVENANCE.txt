@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Formats
+Library=cJSON
+Version=1.7.19
+Upstream=https://github.com/DaveGamble/cJSON.git
+ReleaseRef=v1.7.19
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:15:44Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=c859b25da02955fef659d658b8f324b5cde87be3

@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=f9a3eeb3e09fbea04b1c451ffc422ab2f1e45744
+OriginalReviewPackageSHA256=f184e57b6a4c26b0a0c32e28830ed15f6d1fc664b9476059f1a3dabbc52ed4fd
+OriginalReviewPackage=Library-Formats/Expat-2.7.1-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

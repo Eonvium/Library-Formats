@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=2b978915d82377df13fcbb1fb56660195ded868a
+OriginalReviewPackageSHA256=2bb02fb6c0586375398ede7d1ca27ac3873be3bcb6749d9bd4fa5d467d9a7953
+OriginalReviewPackage=Library-Formats/libpng-1.6.50-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

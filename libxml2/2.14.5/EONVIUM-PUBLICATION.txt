@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=74f3154320df8950eceae4951975cc9dfc3a254d
+OriginalReviewPackageSHA256=4330595543bfc3a4533c783b3c373c31be4660794a0c3fae58d48512ac65aca5
+OriginalReviewPackage=Library-Formats/libxml2-2.14.5-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

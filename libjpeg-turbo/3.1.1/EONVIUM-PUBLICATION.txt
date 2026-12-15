@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=7723f50f3f66b9da74376e6d8badb6162464212c
+OriginalReviewPackageSHA256=369b65ab4e41a98255a4044c1583deabb17031376abe76b90d782725b5995613
+OriginalReviewPackage=Library-Formats/libjpeg-turbo-3.1.1-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

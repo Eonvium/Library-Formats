@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Formats
+Library=libjpeg-turbo
+Version=3.1.1
+Upstream=https://github.com/libjpeg-turbo/libjpeg-turbo.git
+ReleaseRef=3.1.1
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:15:50Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=7723f50f3f66b9da74376e6d8badb6162464212c

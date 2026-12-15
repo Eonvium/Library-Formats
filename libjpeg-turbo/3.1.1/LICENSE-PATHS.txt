@@ -1,0 +1,3 @@
+./LICENSE.md
+./java/doc/legal/LICENSE
+./release/License.rtf

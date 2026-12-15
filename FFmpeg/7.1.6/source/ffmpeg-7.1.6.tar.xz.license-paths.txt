@@ -1,0 +1,10 @@
+ffmpeg-7.1.6/libavcodec/bfin/README
+ffmpeg-7.1.6/libavcodec/sparc/README
+ffmpeg-7.1.6/COPYING.LGPLv2.1
+ffmpeg-7.1.6/COPYING.GPLv2
+ffmpeg-7.1.6/COPYING.LGPLv3
+ffmpeg-7.1.6/COPYING.GPLv3
+ffmpeg-7.1.6/doc/examples/README
+ffmpeg-7.1.6/doc/authors.texi
+ffmpeg-7.1.6/LICENSE.md
+ffmpeg-7.1.6/README.md

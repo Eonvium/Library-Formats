@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Formats
+Library=FFmpeg
+Version=7.1.6
+Upstream=https://ffmpeg.org/releases/ffmpeg-7.1.6.tar.xz
+ReleaseRef=ffmpeg-7.1.6.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:10:39Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=d1406dea139dba8b99409d78222272fe25fe30cc5dad7e11c70874f45e4ed17f
+ArchiveBytesPreserved=yes

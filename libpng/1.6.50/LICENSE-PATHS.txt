@@ -1,0 +1,8 @@
+./AUTHORS
+./LICENSE
+./ci/LICENSE_MIT.txt
+./contrib/gregbook/COPYING
+./contrib/gregbook/LICENSE
+./contrib/pngexif/LICENSE_MIT.txt
+./contrib/pngminus/LICENSE.txt
+./scripts/cmake/AUTHORS.md
